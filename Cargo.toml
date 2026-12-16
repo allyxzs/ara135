@@ -1,0 +1,18 @@
+[package]
+name = "ara135"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 135 Ensino para Crianças — conceitos difíceis em camadas por idade, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara135"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara135"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
